@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riya$whoami
+Riya Gupta
+DevOps Engineer | AWS • Kubernetes • Terraform
+Results-driven DevOps & Cloud Engineer with hands-on experience in AWS, Terraform, Jenkins, and Kubernetes. Skilled in automating deployments, managing cloud infrastructure, and implementing CI/CD pipelines for scalable, reliable systems. Gupta Portfolio - DevOps Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'mono': ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        'terminal-black': '#0a0a0a',
+                        'terminal-green': '#00ff88',
+                        'terminal-cyan': '#00ffff',
+                        'terminal-gray': '#888888',
+                        'terminal-dark': '#1a1a1a',
+                        'terminal-darker': '#0f0f0f',
+                    },
+                    animation: {
+                        'blink': 'blink 1s infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'scan': 'scan 2s linear infinite',
+                    },
+                    keyframes: {
+                        blink: {
+                            '0%, 50%': { opacity: '1' },
+                            '51%, 100%': { opacity: '0' }
+                        },
+                        glow: {
+                            '0%': { textShadow: '0 0 5px #00ff88' },
+                            '100%': { textShadow: '0 0 20px #00ff88, 0 0 30px #00ff88' }
+                        },
+                        scan: {
+                            '0%': { transform: 'translateX(-100%)' },
+                            '100%': { transform: 'translateX(100%)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { scroll-behavior: smooth; }
+        body {
+            font-family: 'JetBrains Mono', monospace;
+            background: #0a0a0a;
+            color: #00ff88;
+        }
+        .terminal-window {
+            background: #0f0f0f;
+            border: 1px solid #00ff88;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+        }
+        .terminal-header {
+            background: #1a1a1a;
+            border-bottom: 1px solid #00ff88;
+            padding: 8px 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .terminal-button {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+        .terminal-button.red { background: #ff5f57; }
+        .terminal-button.yellow { background: #ffbd2e; }
+        .terminal-button.green { background: #28ca42; }
+        .terminal-content {
+            padding: 24px;
+        }
+        .command-prompt {
+            color: #00ffff;
+            margin-right: 8px;
+        }
+        .command-text {
+            color: #00ff88;
+        }
+        .cursor::after {
+            content: '▊';
+            color: #00ff88;
+            animation: blink 1s infinite;
+        }
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 16px;
+        }
+        .tech-item {
+            background: #1a1a1a;
+            border: 1px solid #00ff88;
+            border-radius: 8px;
+            padding: 16px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .tech-item:hover {
+            background: #00ff88;
+            color: #0a0a0a;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px rgba(0, 255, 136, 0.4);
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 16px;
+        }
+        .stat-item {
+            background: #1a1a1a;
+            border: 1px solid #00ff88;
+            border-radius: 8px;
+            padding: 16px;
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #00ffff;
+        }
+        .stat-label {
+            color: #888888;
+            font-size: 0.875rem;
+        }
+        .cta-button {
+            background: #00ff88;
+            color: #0a0a0a;
+            border: 1px solid #00ff88;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            background: #0a0a0a;
+            color: #00ff88;
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        }
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #00ff88, transparent);
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-terminal-black/90 backdrop-blur-sm border-b border-terminal-green/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-4">
+                    <a href="#home" class="text-terminal-green hover:text-terminal-cyan transition-colors">
+                        <span class="command-prompt">>_</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-terminal-green hover:text-terminal-cyan transition-colors">Home</a>
+                    <a href="#about" class="text-terminal-green hover:text-terminal-cyan transition-colors">About</a>
+                    <a href="#skills" class="text-terminal-green hover:text-terminal-cyan transition-colors">Skills</a>
+                    <a href="#experience" class="text-terminal-green hover:text-terminal-cyan transition-colors">Experience</a>
+                    <a href="#projects" class="text-terminal-green hover:text-terminal-cyan transition-colors">Projects</a>
+                    <a href="#contact" class="text-terminal-green hover:text-terminal-cyan transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu" class="md:hidden text-terminal-green">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu-items" class="md:hidden hidden bg-terminal-darker border-t border-terminal-green/30">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-terminal-green hover:text-terminal-cyan">Home</a>
+                <a href="#about" class="block px-3 py-2 text-terminal-green hover:text-terminal-cyan">About</a>
+                <a href="#skills" class="block px-3 py-2 text-terminal-green hover:text-terminal-cyan">Skills</a>
+                <a href="#experience" class="block px-3 py-2 text-terminal-green hover:text-terminal-cyan">Experience</a>
+                <a href="#projects" class="block px-3 py-2 text-terminal-green hover:text-terminal-cyan">Projects</a>
+                <a href="#contact" class="block px-3 py-2 text-terminal-green hover:text-terminal-cyan">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-16">
+
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-button red"></div>
+                        <div class="terminal-button yellow"></div>
+                        <div class="terminal-button green"></div>
+                        <span class="text-terminal-gray text-sm ml-4">riya-gupta@terminal:~$</span>
+                    </div>
+                    <div class="terminal-content text-center">
+                        <div class="mb-12">
+                            <div class="command-prompt text-lg sm:text-2xl mb-6">$whoami</div>
+                            <div class="command-text text-5xl sm:text-7xl font-bold mb-6 animate-glow">Riya Gupta</div>
+                            <div class="text-terminal-cyan text-2xl sm:text-3xl mb-8 font-semibold">DevOps Engineer | AWS • Kubernetes • Terraform</div>
+                            <p class="text-terminal-gray text-lg sm:text-xl mb-12 leading-relaxed max-w-3xl mx-auto">
+                                Results-driven DevOps & Cloud Engineer with hands-on experience in AWS, Terraform, Jenkins, and Kubernetes.
+                                Skilled in automating deployments, managing cloud infrastructure, and implementing CI/CD pipelines for scalable, reliable systems.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                <a href="#projects" class="cta-button">
+                                    <i class="fas fa-folder-open"></i>
+                                    View Projects
+                                </a>
+                                <a href="#contact" class="cta-button">
+                                    <i class="fas fa-terminal"></i>
+                                    Contact Me
+                                </a>
+                                <a href="#" class="cta-button" onclick="downloadResume()">
+                                    <i class="fas fa-download"></i>
+                                    Download Resume
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="section-divider"></div>
+
+                        <!-- Stats -->
+                        <div class="stats-grid mb-8">
+                            <div class="stat-item">
+                                <div class="stat-number">2+</div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">3</div>
+                                <div class="stat-label">Cloud Platforms</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">3+</div>
+                                <div class="stat-label">Projects Completed</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">15+</div>
+                                <div class="stat-label">Technologies</div>
+                            </div>
+                        </div>
+
+                        <div class="section-divider"></div>
+
+                        <!-- Featured Technologies -->
+                        <div class="mb-8">
+                            <h2 class="text-xl font-bold mb-4 command-text">Featured Technologies</h2>
+                            <p class="text-terminal-gray mb-6">A curated selection of the technologies I work with daily to build and deploy scalable systems</p>
+                            <div class="tech-grid">
+                                <div class="tech-item">
+                                    <i class="fab fa-aws text-2xl mb-2"></i>
+                                    <div>AWS</div>
+                                </div>
+                                <div class="tech-item">
+                                    <i class="fab fa-docker text-2xl mb-2"></i>
+                                    <div>Docker</div>
+                                </div>
+                                <div class="tech-item">
+                                    <i class="fab fa-kubernetes text-2xl mb-2"></i>
+                                    <div>Kubernetes</div>
+                                </div>
+                                <div class="tech-item">
+                                    <i class="fas fa-cubes text-2xl mb-2"></i>
+                                    <div>Terraform</div>
+                                </div>
+                                <div class="tech-item">
+                                    <i class="fas fa-code-branch text-2xl mb-2"></i>
+                                    <div>Jenkins</div>
+                                </div>
+                                <div class="tech-item">
+                                    <i class="fas fa-chart-line text-2xl mb-2"></i>
+                                    <div>Monitoring</div>
+                                </div>
+                            </div>
+                            <div class="mt-6">
+                                <a href="#skills" class="cta-button text-sm">
+                                    <i class="fas fa-eye"></i>
+                                    View all skills
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="section-divider"></div>
+
+                        <!-- CTA Section -->
+                        <div>
+                            <h2 class="text-xl font-bold mb-4 command-text">Ready to Deploy Your Vision?</h2>
+                            <p class="text-terminal-gray mb-6">
+                                Let's build something amazing together. From infrastructure automation to DevOps excellence,
+                                I'm here to turn your ideas into production reality.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4">
+                                <a href="#contact" class="cta-button">
+                                    <i class="fas fa-rocket"></i>
+                                    Start a Project
+                                </a>
+                                <a href="https://github.com/RIYAG09" target="_blank" class="cta-button">
+                                    <i class="fab fa-github"></i>
+                                    View Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="text-terminal-gray text-sm">riya-gupta@terminal:~$ cat about.txt</span>
+                    </div>
+                    <div class="terminal-content">
+                        <h2 class="text-2xl font-bold mb-6 command-text">About Me</h2>
+                        <div class="space-y-4 text-terminal-gray leading-relaxed">
+                            <p>
+                                Results-driven <span class="text-terminal-cyan">DevOps & Cloud Engineer</span> with hands-on experience in
+                                AWS, Terraform, Jenkins, and Kubernetes. Promoted within a year for strong performance and initiative.
+                            </p>
+                            <p>
+                                Passionate about <span class="text-terminal-cyan">cloud automation</span>, observability, and modern DevOps practices
+                                that enhance delivery speed and reliability.
+                            </p>
+                            <div class="grid md:grid-cols-2 gap-6 mt-8">
+                                <div class="stat-item">
+                                    <div class="text-terminal-cyan text-lg font-bold mb-2">AWS Certified</div>
+                                    <div class="text-terminal-gray">SysOps Administrator</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="text-terminal-cyan text-lg font-bold mb-2">Azure Admin</div>
+                                    <div class="text-terminal-gray">AZ-104 Certified</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="text-terminal-gray text-sm">riya-gupta@terminal:~$ ls skills/</span>
+                    </div>
+                    <div class="terminal-content">
+                        <h2 class="text-2xl font-bold mb-6 command-text">Technical Skills</h2>
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <div>
+                                <h3 class="text-terminal-cyan mb-4">Cloud & DevOps</h3>
+                                <div class="space-y-2 text-terminal-gray">
+                                    <div>• AWS (EC2, S3, RDS, IAM, Lambda, ECR, EKS)</div>
+                                    <div>• Azure, Docker, Kubernetes</div>
+                                    <div>• Linux, IIS</div>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-terminal-cyan mb-4">Tools & Technologies</h3>
+                                <div class="space-y-2 text-terminal-gray">
+                                    <div>• Terraform (IaC)</div>
+                                    <div>• Jenkins, ArgoCD</div>
+                                    <div>• Git, Bitbucket</div>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-terminal-cyan mb-4">Monitoring & Programming</h3>
+                                <div class="space-y-2 text-terminal-gray">
+                                    <div>• Grafana, Prometheus, Loki</div>
+                                    <div>• Node.js, React.js, TypeScript</div>
+                                    <div>• Next.js, JavaScript</div>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-terminal-cyan mb-4">Soft Skills</h3>
+                                <div class="space-y-2 text-terminal-gray">
+                                    <div>• Problem Solving</div>
+                                    <div>• Team Collaboration</div>
+                                    <div>• Communication</div>
+                                    <div>• Adaptability, Leadership</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="text-terminal-gray text-sm">riya-gupta@terminal:~$ cat experience.txt</span>
+                    </div>
+                    <div class="terminal-content">
+                        <h2 class="text-2xl font-bold mb-6 command-text">Professional Experience</h2>
+                        <div class="space-y-6">
+                            <!-- INADEV Associate DevOps Engineer -->
+                            <div class="stat-item">
+                                <div class="flex justify-between items-start mb-3">
+                                    <div>
+                                        <h3 class="text-terminal-cyan text-lg font-bold">Associate DevOps Engineer</h3>
+                                        <div class="text-terminal-green">INADEV INDIA, Noida</div>
+                                    </div>
+                                    <span class="text-terminal-gray text-sm">April 2025 – Present</span>
+                                </div>
+                                <ul class="text-terminal-gray space-y-2">
+                                    <li>• Promoted from Graduate Trainee to Associate DevOps Engineer based on performance</li>
+                                    <li>• Automated infrastructure provisioning using Terraform, reducing manual setup time by 60%</li>
+                                    <li>• Managed AWS resources (EC2, RDS, IAM, S3) ensuring secure, scalable environments</li>
+                                    <li>• Built and maintained CI/CD pipelines with Jenkins for reliable deployments</li>
+                                    <li>• Contributed to internal DevOps platform "CEEBIT" and "Skill Portal" project</li>
+                                </ul>
+                            </div>
+
+                            <!-- INADEV Graduate Engineer Trainee -->
+                            <div class="stat-item">
+                                <div class="flex justify-between items-start mb-3">
+                                    <div>
+                                        <h3 class="text-terminal-cyan text-lg font-bold">Graduate Engineer Trainee (DevOps)</h3>
+                                        <div class="text-terminal-green">INADEV INDIA, Noida</div>
+                                    </div>
+                                    <span class="text-terminal-gray text-sm">March 2024 – March 2025</span>
+                                </div>
+                                <ul class="text-terminal-gray space-y-2">
+                                    <li>• Transitioned from Frontend to DevOps, contributing to AWS and Kubernetes migration</li>
+                                    <li>• Deployed and managed containerized microservices on EKS with proper configurations</li>
+                                    <li>• Implemented and maintained CI/CD pipelines using Jenkins for automated deployments</li>
+                                </ul>
+                            </div>
+
+                            <!-- Cognizant Programmer Analyst Trainee -->
+                            <div class="stat-item">
+                                <div class="flex justify-between items-start mb-3">
+                                    <div>
+                                        <h3 class="text-terminal-cyan text-lg font-bold">Programmer Analyst Trainee</h3>
+                                        <div class="text-terminal-green">COGNIZANT TECHNOLOGY SOLUTIONS, Hyderabad</div>
+                                    </div>
+                                    <span class="text-terminal-gray text-sm">Oct 2023 – March 2024</span>
+                                </div>
+                                <ul class="text-terminal-gray space-y-2">
+                                    <li>• Developed full-stack applications using Angular, Node.js, TypeScript, MySQL</li>
+                                    <li>• Improved API integration and frontend performance for better user experience</li>
+                                </ul>
+                            </div>
+
+                            <!-- ASG TechSolutions Intern -->
+                            <div class="stat-item">
+                                <div class="flex justify-between items-start mb-3">
+                                    <div>
+                                        <h3 class="text-terminal-cyan text-lg font-bold">Software Engineer Intern (Web Development)</h3>
+                                        <div class="text-terminal-green">ASG TechSolutions, Noida</div>
+                                    </div>
+                                    <span class="text-terminal-gray text-sm">May 2020 – Aug 2020</span>
+                                </div>
+                                <ul class="text-terminal-gray space-y-2">
+                                    <li>• Developed the official company website using HTML, CSS, JavaScript, and MySQL</li>
+                                    <li>• Improved website performance and responsiveness across devices</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="text-terminal-gray text-sm">riya-gupta@terminal:~$ ls projects/</span>
+                    </div>
+                    <div class="terminal-content">
+                        <h2 class="text-2xl font-bold mb-6 command-text">Featured Projects</h2>
+                        <div class="grid md:grid-cols-1 lg:grid-cols-2 gap-6">
+                            <!-- Dor Foundation -->
+                            <div class="stat-item">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h3 class="text-terminal-cyan text-lg font-bold">Dor Foundation</h3>
+                                    <span class="text-terminal-gray text-sm">March 2026 – Present</span>
+                                </div>
+                                <p class="text-terminal-gray mb-4">
+                                    Designed and provisioned AWS infrastructure using Terraform (VPC, EC2, RDS, Security Groups).
+                                    Built Jenkins CI/CD pipelines reducing deployment time by 40%.
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">AWS</span>
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">Terraform</span>
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">Jenkins</span>
+                                </div>
+                            </div>
+
+                            <!-- EMAAR -->
+                            <div class="stat-item">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h3 class="text-terminal-cyan text-lg font-bold">EMAAR Client App</h3>
+                                    <span class="text-terminal-gray text-sm">Aug 2025 – Present</span>
+                                </div>
+                                <p class="text-terminal-gray mb-4">
+                                    Managing end-to-end deployment pipelines using Jenkins and Bitbucket.
+                                    Monitoring Node.js services with PM2 and Windows IIS servers.
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">Jenkins</span>
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">Bitbucket</span>
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">Node.js</span>
+                                </div>
+                            </div>
+
+                            <!-- Skill Portal -->
+                            <div class="stat-item">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h3 class="text-terminal-cyan text-lg font-bold">Skill Portal</h3>
+                                    <span class="text-terminal-gray text-sm">June 2025 – Present</span>
+                                </div>
+                                <p class="text-terminal-gray mb-4">
+                                    Migrated internal platform to AWS with full observability stack (Prometheus, Grafana, Loki, Alertmanager).
+                                    Reduced infra costs by 30% using ArgoCD and GitOps.
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">ArgoCD</span>
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">Grafana</span>
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">EKS</span>
+                                </div>
+                            </div>
+
+                            <!-- CI/CD Monitoring -->
+                            <div class="stat-item">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h3 class="text-terminal-cyan text-lg font-bold">CI/CD Monitoring System</h3>
+                                    <span class="text-terminal-gray text-sm"></span>
+                                </div>
+                                <p class="text-terminal-gray mb-4">
+                                    Developed automated CI/CD monitoring system integrating Jenkins with Microsoft Teams
+                                    for real-time failure notifications.
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">Jenkins</span>
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">Teams</span>
+                                    <span class="px-2 py-1 bg-terminal-darker border border-terminal-green text-terminal-green text-xs rounded">Bitbucket</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="text-terminal-gray text-sm">riya-gupta@terminal:~$ ./contact.sh</span>
+                    </div>
+                    <div class="terminal-content">
+                        <h2 class="text-2xl font-bold mb-6 command-text">Let's Connect</h2>
+                        <p class="text-terminal-gray mb-8">
+                            Ready to build scalable cloud infrastructure and automate your DevOps workflows?
+                            Let's discuss your next project!
+                        </p>
+
+                        <!-- Contact Form -->
+                        <form id="contact-form" class="space-y-6 mb-8">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <input type="text" id="firstName" name="firstName" placeholder="First Name"
+                                       class="w-full bg-terminal-darker border border-terminal-green text-terminal-green px-4 py-3 rounded focus:outline-none focus:border-terminal-cyan">
+                                <input type="text" id="lastName" name="lastName" placeholder="Last Name"
+                                       class="w-full bg-terminal-darker border border-terminal-green text-terminal-green px-4 py-3 rounded focus:outline-none focus:border-terminal-cyan">
+                            </div>
+                            <input type="email" id="email" name="email" placeholder="Email"
+                                   class="w-full bg-terminal-darker border border-terminal-green text-terminal-green px-4 py-3 rounded focus:outline-none focus:border-terminal-cyan">
+                            <textarea id="message" name="message" rows="6" placeholder="Your Message"
+                                      class="w-full bg-terminal-darker border border-terminal-green text-terminal-green px-4 py-3 rounded focus:outline-none focus:border-terminal-cyan resize-none"></textarea>
+                            <button type="submit" class="cta-button w-full">
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                Send Message
+                            </button>
+                        </form>
+
+                        <div id="form-status" class="mb-8 text-center"></div>
+
+                        <!-- Contact Links -->
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <a href="mailto:riya.csit09@gmail.com" class="stat-item text-center hover:bg-terminal-green hover:text-terminal-black transition-all">
+                                <i class="fas fa-envelope text-2xl mb-2"></i>
+                                <div class="text-sm">Email</div>
+                            </a>
+                            <a href="https://www.linkedin.com/in/riya-gupta09" target="_blank" class="stat-item text-center hover:bg-terminal-green hover:text-terminal-black transition-all">
+                                <i class="fab fa-linkedin text-2xl mb-2"></i>
+                                <div class="text-sm">LinkedIn</div>
+                            </a>
+                            <a href="https://github.com/RIYAG09" target="_blank" class="stat-item text-center hover:bg-terminal-green hover:text-terminal-black transition-all">
+                                <i class="fab fa-github text-2xl mb-2"></i>
+                                <div class="text-sm">GitHub</div>
+                            </a>
+                            <div class="stat-item text-center">
+                                <i class="fas fa-map-marker-alt text-2xl mb-2"></i>
+                                <div class="text-sm">Noida, UP</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-terminal-green/30 py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="terminal-window">
+                <div class="terminal-content">
+                    <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                        <div class="flex items-center space-x-6">
+                            <a href="https://github.com/RIYAG09" target="_blank" class="text-terminal-green hover:text-terminal-cyan transition-colors">
+                                <i class="fab fa-github text-xl"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/riya-gupta09" target="_blank" class="text-terminal-green hover:text-terminal-cyan transition-colors">
+                                <i class="fab fa-linkedin text-xl"></i>
+                            </a>
+                            <a href="mailto:riya.csit09@gmail.com" class="text-terminal-green hover:text-terminal-cyan transition-colors">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </a>
+                        </div>
+                        <div class="text-center md:text-right">
+                            <div class="command-prompt mb-2">$cat copyright.txt</div>
+                            <div class="text-terminal-gray">
+                                <p>© 2026 Riya Gupta</p>
+                                <p>Built with ❤️ for DevOps excellence</p>
+                                <p class="text-terminal-cyan">Status: Available for opportunities</p>
+                            </div>
+                        </div>
+                        <div class="text-terminal-gray text-sm">
+                            <div class="mb-2">Powered by:</div>
+                            <div class="flex space-x-4">
+                                <span class="px-2 py-1 bg-terminal-darker border border-terminal-green rounded text-terminal-green">HTML</span>
+                                <span class="px-2 py-1 bg-terminal-darker border border-terminal-green rounded text-terminal-green">CSS</span>
+                                <span class="px-2 py-1 bg-terminal-darker border border-terminal-green rounded text-terminal-green">JS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu-items');
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Contact Form Submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+
+            const statusDiv = document.getElementById('form-status');
+            statusDiv.innerHTML = '<div class="text-terminal-cyan">Sending message...</div>';
+
+            fetch('http://localhost:5000/contact', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(data),
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.code === 200) {
+                    statusDiv.innerHTML = '<div class="text-terminal-green">Message sent successfully!</div>';
+                    this.reset();
+                } else {
+                    statusDiv.innerHTML = '<div class="text-red-400">Failed to send message. Please try again.</div>';
+                }
+            })
+            .catch(error => {
+                statusDiv.innerHTML = '<div class="text-red-400">Error sending message. Please try again.</div>';
+                console.error('Error:', error);
+            });
+        });
+
+        // Add cursor animation to command prompts
+        document.querySelectorAll('.command-prompt').forEach(prompt => {
+            if (!prompt.classList.contains('cursor')) {
+                prompt.classList.add('cursor');
+            }
+        });
+
+        // Download Resume Function
+        function downloadResume() {
+            // Create a temporary link to download the PDF
+            const link = document.createElement('a');
+            link.href = 'Riya_Gupta_Devops_Resume_April_2026.pdf';
+            link.download = 'Riya_Gupta_DevOps_Resume_April_2026.pdf';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        // Scroll to Top Button Functionality
+        const scrollToTopBtn = document.getElementById('scroll-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                scrollToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+                scrollToTopBtn.classList.add('opacity-100', 'pointer-events-auto');
+            } else {
+                scrollToTopBtn.classList.remove('opacity-100', 'pointer-events-auto');
+                scrollToTopBtn.classList.add('opacity-0', 'pointer-events-none');
+            }
+        });
+
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'instant' // Instant scroll as requested
+            });
+        });
+    </script>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" class="fixed bottom-6 right-6 w-12 h-12 bg-gradient-2 text-primary rounded-full shadow-2xl hover:scale-110 transition-all duration-300 opacity-0 pointer-events-none z-50 border border-terminal-green/30">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+</body>
+</html>
