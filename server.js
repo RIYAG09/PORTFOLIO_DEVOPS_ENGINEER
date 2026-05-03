@@ -42,7 +42,10 @@ router.post("/contact", (req, res) => {
   const email = req.body.email;
   const message = req.body.message;
   const phone = req.body.phone || "Not provided";
-  
+
+  console.log("📧 Contact form submission received:");
+  console.log({ name, email, phone, message });
+
   // Store message in memory
   const contactData = {
     name,
@@ -65,17 +68,18 @@ router.post("/contact", (req, res) => {
 
   // If email is configured, send it; otherwise just log
   if (contactEmail) {
+    console.log("📤 Attempting to send email...");
     contactEmail.sendMail(mail, (error) => {
       if (error) {
-        console.log("Email send error:", error);
+        console.log("❌ Email send error:", error.message);
         res.json({ code: 200, status: "Message Received (Email failed but logged)" });
       } else {
-        console.log("✓ Email sent successfully from:", email);
+        console.log("✅ Email sent successfully to:", process.env.EMAIL_USER);
         res.json({ code: 200, status: "Message Sent" });
       }
     });
   } else {
-    console.log("✓ Message received and stored:");
+    console.log("⚠️ Email not configured, message stored locally");
     console.log(contactData);
     res.json({ code: 200, status: "Message Received" });
   }
