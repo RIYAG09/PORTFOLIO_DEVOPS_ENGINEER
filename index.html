@@ -694,7 +694,7 @@ Results-driven DevOps & Cloud Engineer with hands-on experience in AWS, Terrafor
             const statusDiv = document.getElementById('form-status');
             statusDiv.innerHTML = '<div class="text-terminal-cyan">Sending message...</div>';
 
-            fetch('http://localhost:5000/contact', {
+            fetch('/api/contact', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
